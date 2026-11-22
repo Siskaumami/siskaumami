@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "id": "foundation-siskaumami-20261122",
+  "what": "Document source-observed repository foundation and limitations",
+  "why": "Previous Nexron onboarding omitted project-specific evidence",
+  "risks": "Presence of portfolio HTML or a CNAME does not validate the contents of a CV, current personal information, website availability or permissions to republish personal data.",
+  "goal_impact": "Improve audit traceability without altering app features or data",
+  "actor_kind": "ai_generated",
+  "evidence": [
+    {
+      "repository_id": 1014426023,
+      "kind": "source",
+      "path": "index.html",
+      "commit": "ce16b9e327238d3d99d8404ffb40bb63555c5476"
+    }
+  ],
+  "decision_id": "NXR-FOUNDATION-20261122-SISKAUMAMI"
+}
